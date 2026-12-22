@@ -2,7 +2,7 @@ services:
   - type: web
     name: blackframe-game-server
     runtime: node
-    plan: starter
+    plan: free
     buildCommand: npm install
     startCommand: npm run start -w @blackframe/server
     envVars:
