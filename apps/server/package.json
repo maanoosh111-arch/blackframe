@@ -1,0 +1,19 @@
+{
+  "name": "@blackframe/server",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "colyseus": "^0.16.5",
+    "@colyseus/schema": "^3.0.0",
+    "@colyseus/ws-transport": "^0.16.5"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.0",
+    "typescript": "~5.9.3"
+  }
+}

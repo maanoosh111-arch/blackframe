@@ -1,0 +1,10 @@
+{
+  "name": "blackframe",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "npm run dev -w @blackframe/client",
+    "dev:server": "npm run dev -w @blackframe/server",
+    "build": "npm run build -w @blackframe/client"
+  }
+}

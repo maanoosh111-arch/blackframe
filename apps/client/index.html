@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090d11" />
+    <title>BLACKFRAME // Tactical Training</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="boot">
+        <div class="brand">BLACKFRAME</div>
+        <div class="sub">TACTICAL SIMULATION // WEB PROTOTYPE</div>
+        <button id="start">ENTER TRAINING</button>
+        <p>WASD move · Mouse look · Left click fire · ESC release mouse</p>
+      </div>
+      <div id="hud">
+        <div class="topline"><span>REC <b class="rec-dot">●</b></span><span>CAM 01 / LIVE</span></div>
+        <div class="crosshair"><i></i><b></b></div>
+        <div class="bottomline"><span id="ammo">30 / 090</span><span>TRAINING FACILITY // SECTOR 04</span></div>
+        <div id="hit">TARGET HIT</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

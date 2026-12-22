@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: blackframe-game-server
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm run start -w @blackframe/server
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+
+  - type: web
+    name: blackframe-client
+    runtime: static
+    buildCommand: npm install && npm run build -w @blackframe/client
+    staticPublishPath: apps/client/dist

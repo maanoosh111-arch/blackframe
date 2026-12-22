@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+:root { font-family:'IBM Plex Mono',monospace; color:#e7edf0; background:#080c10; }
+* { box-sizing:border-box }
+html,body,#app { width:100%;height:100%;margin:0;overflow:hidden }
+canvas { display:block }
+#boot { position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(ellipse at center,#1a2429 0%,#080c10 70%);text-align:center }
+.brand { font:800 clamp(54px,10vw,112px)/.9 'Barlow Condensed',sans-serif;letter-spacing:.12em;color:#f1f4f3;text-shadow:0 0 35px #b6d3d333 }
+.sub { margin-top:16px;color:#8e9ca0;font-size:11px;letter-spacing:.25em }
+#start { margin-top:48px;padding:15px 36px;border:1px solid #b9c9c5;background:#dce7e2;color:#101718;font:700 13px 'IBM Plex Mono';letter-spacing:.12em;cursor:pointer }
+#start:hover { background:white }
+#boot p { margin-top:20px;color:#77858a;font-size:10px }
+#hud { display:none;position:absolute;inset:0;pointer-events:none;text-shadow:0 1px 4px #000 }
+.topline,.bottomline { position:absolute;left:28px;right:28px;display:flex;justify-content:space-between;font-size:11px;letter-spacing:.12em;color:#d9e1df }
+.topline {top:24px}.bottomline {bottom:24px}
+.rec-dot {color:#ee4b40;animation:pulse 1.2s infinite}
+@keyframes pulse {50%{opacity:.25}}
+.crosshair {position:absolute;left:50%;top:50%;width:18px;height:18px;transform:translate(-50%,-50%);opacity:.9}
+.crosshair:before,.crosshair:after {content:'';position:absolute;background:#e6eee9;box-shadow:0 0 3px #000}
+.crosshair:before {width:1px;height:16px;left:8px;top:1px}.crosshair:after {height:1px;width:16px;top:8px;left:1px}
+#hit {position:absolute;left:50%;top:56%;transform:translateX(-50%);font-size:10px;letter-spacing:.2em;color:#f0d7a4;opacity:0}
+#hit.show {opacity:1}
+body:after {content:'';position:fixed;inset:0;pointer-events:none;opacity:.09;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E")}
