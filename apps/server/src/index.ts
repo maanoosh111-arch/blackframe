@@ -29,7 +29,8 @@ class TrainingRoom extends Room<State> {
   }
   onLeave(client: any) { this.state.players.delete(client.sessionId); }
 }
+const port = Number(process.env.PORT) || 2567;
 const gameServer = new Server({ transport: new WebSocketTransport({}) });
 gameServer.define('training', TrainingRoom);
-gameServer.listen(2567);
-console.log('BLACKFRAME server listening on :2567');
+await gameServer.listen(port, '0.0.0.0');
+console.log(`BLACKFRAME server listening on 0.0.0.0:${port}`);
